@@ -1,0 +1,26 @@
+[20-Jan-2026 14:59:35 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Controller" not found in D:\xampp\htdocs\lab10_hr\app\controllers\EmployeeController.php:6
+Stack trace:
+#0 D:\xampp\htdocs\lab10_hr\public\index.php(50): require_once()
+#1 {main}
+  thrown in D:\xampp\htdocs\lab10_hr\app\controllers\EmployeeController.php on line 6
+[20-Jan-2026 14:59:37 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Controller" not found in D:\xampp\htdocs\lab10_hr\app\controllers\EmployeeController.php:6
+Stack trace:
+#0 D:\xampp\htdocs\lab10_hr\public\index.php(50): require_once()
+#1 {main}
+  thrown in D:\xampp\htdocs\lab10_hr\app\controllers\EmployeeController.php on line 6
+[20-Jan-2026 15:00:56 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Controller" not found in D:\xampp\htdocs\lab10_hr\app\controllers\EmployeeController.php:6
+Stack trace:
+#0 D:\xampp\htdocs\lab10_hr\public\index.php(50): require_once()
+#1 {main}
+  thrown in D:\xampp\htdocs\lab10_hr\app\controllers\EmployeeController.php on line 6
+[20-Jan-2026 15:03:52 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Controller" not found in D:\xampp\htdocs\lab10_hr\app\controllers\EmployeeController.php:6
+Stack trace:
+#0 D:\xampp\htdocs\lab10_hr\public\index.php(45): require_once()
+#1 {main}
+  thrown in D:\xampp\htdocs\lab10_hr\app\controllers\EmployeeController.php on line 6
+[20-Jan-2026 15:04:39 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "Controller" not found in D:\xampp\htdocs\lab10_hr\app\controllers\EmployeeController.php:6
+Stack trace:
+#0 D:\xampp\htdocs\lab10_hr\public\index.php(45): require_once()
+#1 {main}
+  thrown in D:\xampp\htdocs\lab10_hr\app\controllers\EmployeeController.php on line 6
+SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO)SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO)SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO)SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO)SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO)SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO)SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO)SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO)SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO)SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO)SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO)SQLSTATE[HY000] [1049] Unknown database 'hr_db'SQLSTATE[HY000] [1049] Unknown database 'hr_db'SQLSTATE[HY000] [1049] Unknown database 'hr_db'SQLSTATE[HY000] [1049] Unknown database 'hr_db'SQLSTATE[HY000] [1049] Unknown database 'hr_db'SQLSTATE[HY000] [1049] Unknown database 'hr_db'SQLSTATE[HY000] [1049] Unknown database 'hr_db'SQLSTATE[HY000] [1049] Unknown database 'hr_db'
